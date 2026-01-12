@@ -1,0 +1,20 @@
+name: video_call
+
+description: A simple Flutter app for Jitsi video calls
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+
+dependencies:
+  jitsi_meet_flutter_sdk: ^10.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
